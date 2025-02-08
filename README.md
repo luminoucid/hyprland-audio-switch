@@ -1,6 +1,6 @@
 # Hyprland Audio Switch 
 
-Simple one-button audio switch for Hyprland.<br>
+Simple one-button audio output switch for Hyprland.<br>
 Toggle between speakers and headphones.
 
 Works out of the box with the [cachyos-hyprland-settings](https://github.com/CachyOS/cachyos-hyprland-settings) package and configuration. <br>
