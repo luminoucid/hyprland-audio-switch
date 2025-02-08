@@ -38,10 +38,11 @@ Required Hyprland configuration:
 
 3. **Set a key bind in `hyprland.conf`**  
    Add the following line to your `hyprland.conf`:  
-
    ```ini
-   bind = , XF86HomePage, exec, ~/.config/hypr/scripts/hyprland-audio-switch.py.py
+   bind = , XF86HomePage, exec, ~/.config/hypr/scripts/hyprland-audio-switch.py
    ```  
+   Replace `XF86HomePage` with your preferred keybinding.
+
 
 ## Configuration  
 
