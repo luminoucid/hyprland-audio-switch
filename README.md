@@ -27,7 +27,7 @@ Required Hyprland configuration:
 2. **Set permission for the script**  
    Allow the execution of `hyprluxasw.py`:  
 
-   ```
+   ```bash
    chmod +x ~/.config/hypr/scripts/hyprluxasw.py
    ```  
 
