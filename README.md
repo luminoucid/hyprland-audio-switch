@@ -18,17 +18,17 @@ Required Hyprland configuration:
 ## Setup  
 
 1. **Copy the script**  
-   Place the `hyprluxasw.py` script in the following directory:  
+   Place the `hyprland-audio-switch.py` script in the following directory:  
 
    ```bash
    ~/.config/hypr/scripts/
    ```  
 
 2. **Set permission for the script**  
-   Allow the execution of `hyprluxasw.py`:  
+   Allow the execution of `hyprland-audio-switch.py`:  
 
    ```bash
-   chmod +x ~/.config/hypr/scripts/hyprluxasw.py
+   chmod +x ~/.config/hypr/scripts/hyprland-audio-switch.py
    ```  
 
 
@@ -37,7 +37,7 @@ Required Hyprland configuration:
    Add the following line to your `hyprland.conf`:  
 
    ```ini
-   bind = , XF86HomePage, exec, ~/.config/hypr/scripts/hyprluxasw.py
+   bind = , XF86HomePage, exec, ~/.config/hypr/scripts/hyprland-audio-switch.py.py
    ```  
 
 ## Configuration  
