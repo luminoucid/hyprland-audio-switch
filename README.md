@@ -1,4 +1,4 @@
-# Hyprland audio switch 
+# Hyprland Audio Switch 
 
 Simple one-button audio switch for Hyprland.<br>
 This script is not officially affiliated with Hyprland.
