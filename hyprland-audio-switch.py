@@ -94,9 +94,10 @@ def toggle_sink():
     if current_index == -1:
         return
 
-    # Deque and rotate the list so the current sink is the last to pop
+    # Deque and rotate the list so the current sink is the first to pop
     sinks = deque(sinks)
-    sinks.rotate(-current_index - 1)
+    sinks.rotate(-current_index)
+    sinks.popleft()
     for sink in sinks:
         if set_and_confirm_sink(sink):
             notify(f"{sink['sink_name']}")
