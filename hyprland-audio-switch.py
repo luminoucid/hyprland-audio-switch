@@ -73,9 +73,6 @@ def set_and_confirm_sink(sink):
     # Check that this sink is the new default
     sinks = get_sinks()
     new_default_index = current_default_index(sinks)
-    print("testing new sink")
-    print(f"Attempting to set to {sink['sink_id']}")
-    print(f"Set to {sinks[new_default_index]['sink_id']}")
     if sink["sink_id"] == sinks[new_default_index]["sink_id"]:
         return True
     else:
@@ -97,7 +94,7 @@ def toggle_sink():
     if current_index == -1:
         return
 
-    # Deque and rotate the list so the current sink is first
+    # Deque and rotate the list so the current sink is the last to pop
     sinks = deque(sinks)
     sinks.rotate(-current_index - 1)
     for sink in sinks:
@@ -110,4 +107,3 @@ def toggle_sink():
 
 # Execute script
 toggle_sink()
-
