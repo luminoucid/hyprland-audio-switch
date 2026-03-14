@@ -1,5 +1,7 @@
 # Hyprland Audio Switch 
 
+> ℹ️ Omarchy had this built in, but I just didn't notice it: https://github.com/basecamp/omarchy/commits/dev/bin/omarchy-cmd-audio-switch
+
 Simple one-button audio output switch for Hyprland.<br>
 Toggle between speakers and headphones.
 
